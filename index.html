@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>homepage</title>
+
+  <link rel="stylesheet" href="/style.css">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/app_icons/favicon-16x16.png">
+
+  <link rel="apple-touch-icon" sizes="192x192" href="app_icons/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="512x512" href="app_icons/favicon-512x512.png">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+  <script src="/main.js" type="module" async></script>
+</head>
+<body>
+
+  <div id="splash-wrapper">
+    <div id="splash">
+      <h2>Please allow motion!!</h2>
+      <p>we need to access the orientation of the device to control the game</p>
+      <br>
+      <button id="permission-button">Allow Access!</button>
+      <br>
+    </div>
+
+    <div id="warning">
+      <h2>noo why did you not do it??</h2>
+      <p>you can only close and re-open the app :(</p>
+    </div>
+  </div>
+
+  <div id="theme-selector">
+    <h1>charades</h1>
+  </div>
+
+  <div id="edit">
+    <h1>edit</h1>
+    <textarea id="edit-field" spellcheck="false"></textarea>
+    <button id="ai-prompt-template" style="height: 90px;">AI prompt template</button>
+    <button id="edit-home-button">back to home</button>
+  </div>
+
+  <div id="game">
+    <p id="timer">60</p>
+    <p id="game-theme">theme</p>
+    <p id="quit-button">x</p>
+
+    <div class="center">
+      <h1 id="word" style="font-size: 100px;">word</h1>
+    </div>
+  </div>
+
+  <div id="end">
+    <h1>end</h1>
+    <div id="results"></div>
+    <button id="home-button">back to home</button>
+  </div>
+
+</body>
+</html>
